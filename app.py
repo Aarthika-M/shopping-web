@@ -348,6 +348,6 @@ def view_product_detail(product_id):
 
 # === Run Server === #
 
-if __name__ == '__main__' and os.environ.get("VERCEL") is None:
+if __name__ == '__main__' :
     # Only run locally if not on Vercel
     app.run(debug=True)
